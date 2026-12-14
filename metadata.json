@@ -1,0 +1,8 @@
+{
+  "name": "Remix Harshika Gahlot — Script Writer Portfolio",
+  "description": "Sample short-form video scripts turning business ideas from around the world into reels for India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

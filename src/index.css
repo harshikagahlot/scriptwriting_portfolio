@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #111111;
+    background-color: #ffffff;
+  }
+
+  /* Offset anchor targets for the sticky header height */
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+}
