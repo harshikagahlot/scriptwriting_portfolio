@@ -20,14 +20,14 @@ export function RevealSection({
 }: RevealSectionProps) {
   const bgClass = background === 'lavender' ? 'bg-[#EDE7FB]' : 'bg-white';
   const heightClass = fullHeight
-    ? 'min-h-[calc(100svh-4rem)] flex flex-col justify-center py-16 sm:py-20'
-    : 'py-16 sm:py-20 lg:py-24';
+    ? 'min-h-[calc(100svh-4rem)] flex flex-col justify-center py-12 sm:py-16 lg:py-20'
+    : 'py-12 sm:py-16 lg:py-24';
 
   return (
     <section
       id={id}
       aria-label={ariaLabel}
-      className={`w-full ${bgClass} ${heightClass} px-6 sm:px-10`}
+      className={`w-full ${bgClass} ${heightClass} px-5 sm:px-8 lg:px-10`}
     >
       {immediate ? (
         <div className="max-w-[920px] w-full mx-auto">{children}</div>

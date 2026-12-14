@@ -41,18 +41,18 @@ export function Navbar({ activeSection }: NavbarProps) {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-white/92 backdrop-blur-md border-b border-[#B9A7F0]/35">
-      <div className="max-w-[1080px] mx-auto px-6 sm:px-10 h-16 flex items-center justify-between gap-8">
+      <div className="max-w-[1080px] mx-auto px-5 sm:px-8 lg:px-10 h-16 flex items-center justify-between gap-6 lg:gap-8">
         <a
           href="#hero"
           onClick={(e) => handleNavClick(e, 'hero')}
-          className="text-[18px] sm:text-[19px] font-semibold tracking-tight text-[#111111] whitespace-nowrap shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5A449E]"
+          className="text-[clamp(1.0625rem,1rem+0.2vw,1.1875rem)] font-semibold tracking-tight text-[#111111] whitespace-nowrap shrink-0 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5A449E]"
         >
           Harshika Gahlot
         </a>
 
         <nav
           aria-label="Primary navigation"
-          className="hidden md:flex items-center gap-6 lg:gap-8"
+          className="hidden md:flex items-center gap-5 lg:gap-8"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
@@ -62,7 +62,7 @@ export function Navbar({ activeSection }: NavbarProps) {
                 href={item.href}
                 onClick={(e) => handleNavClick(e, item.id)}
                 aria-current={isActive ? 'location' : undefined}
-                className={`relative py-1.5 text-[15.5px] lg:text-[16px] whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5A449E] rounded-sm ${
+                className={`relative py-1.5 text-[clamp(0.9375rem,0.9rem+0.15vw,1rem)] whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5A449E] rounded-sm ${
                   isActive
                     ? 'font-semibold text-[#111111]'
                     : 'font-medium text-[#111111]/70 hover:text-[#111111]'
@@ -103,7 +103,7 @@ export function Navbar({ activeSection }: NavbarProps) {
         <nav
           id="mobile-navigation"
           aria-label="Mobile navigation"
-          className="md:hidden bg-white border-t border-[#B9A7F0]/35 px-6 py-3"
+          className="md:hidden bg-white border-t border-[#B9A7F0]/35 px-5 py-3"
         >
           <ul className="flex flex-col gap-1">
             {NAV_ITEMS.map((item) => {
@@ -114,7 +114,7 @@ export function Navbar({ activeSection }: NavbarProps) {
                     href={item.href}
                     onClick={(e) => handleNavClick(e, item.id)}
                     aria-current={isActive ? 'location' : undefined}
-                    className={`flex items-center justify-between min-h-[44px] px-3 rounded-md text-[17px] transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E] ${
+                    className={`flex items-center justify-between min-h-[44px] px-3 rounded-md text-[1.0625rem] transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E] ${
                       isActive
                         ? 'bg-[#EDE7FB] font-semibold text-[#111111]'
                         : 'font-medium text-[#111111]/80 hover:bg-[#EDE7FB]/60 hover:text-[#111111]'

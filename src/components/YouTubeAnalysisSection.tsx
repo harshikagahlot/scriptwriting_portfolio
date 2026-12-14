@@ -19,14 +19,14 @@ import { RevealSection } from './RevealSection';
 function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
   if (block.type === 'callout') {
     return (
-      <div className="bg-[#EDE7FB]/55 border border-[#B9A7F0]/80 rounded-xl p-5 sm:p-6">
+      <div className="bg-[#EDE7FB]/55 border border-[#B9A7F0]/80 rounded-xl p-4 sm:p-6">
         {block.label && (
-          <p className="text-[13px] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-2">
+          <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-2">
             {block.label}
           </p>
         )}
         {block.text && (
-          <p className="text-[16px] sm:text-[17px] leading-[1.68] text-[#111111] max-w-[66ch]">
+          <p className="text-[clamp(1rem,0.96rem+0.18vw,1.0625rem)] leading-[1.68] text-[#111111] max-w-[66ch]">
             {block.text}
           </p>
         )}
@@ -36,9 +36,9 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
 
   if (block.type === 'quote') {
     return (
-      <div className="bg-[#EDE7FB]/45 border border-[#B9A7F0]/75 rounded-xl p-5 sm:p-6 space-y-3">
+      <div className="bg-[#EDE7FB]/45 border border-[#B9A7F0]/75 rounded-xl p-4 sm:p-6 space-y-3">
         {block.label && (
-          <p className="text-[13px] font-semibold uppercase tracking-[0.09em] text-[#5A449E]">
+          <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.09em] text-[#5A449E]">
             {block.label}
           </p>
         )}
@@ -47,7 +47,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
             {block.quotes.map((quote) => (
               <p
                 key={quote}
-                className="text-[17px] sm:text-[18px] font-semibold leading-[1.55] text-[#111111]"
+                className="text-[clamp(1.0625rem,1rem+0.25vw,1.125rem)] font-semibold leading-[1.55] text-[#111111]"
               >
                 {quote}
               </p>
@@ -55,7 +55,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
           </div>
         )}
         {block.text && (
-          <p className="text-[15.5px] sm:text-[16px] leading-[1.66] text-[#111111]/80 max-w-[66ch]">
+          <p className="text-[clamp(0.96875rem,0.94rem+0.15vw,1rem)] leading-[1.66] text-[#111111]/80 max-w-[66ch]">
             {block.text}
           </p>
         )}
@@ -67,7 +67,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
     return (
       <div>
         {block.label && (
-          <p className="text-[13px] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-3">
+          <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-3">
             {block.label}
           </p>
         )}
@@ -75,7 +75,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
           {block.items?.map((item) => (
             <li
               key={item}
-              className="flex items-start gap-3 text-[16px] sm:text-[17px] leading-[1.66] text-[#111111]"
+              className="flex items-start gap-3 text-[clamp(1rem,0.96rem+0.18vw,1.0625rem)] leading-[1.66] text-[#111111]"
             >
               <span
                 aria-hidden="true"
@@ -93,7 +93,7 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
     return (
       <div>
         {block.label && (
-          <p className="text-[13px] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-3.5">
+          <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-3.5">
             {block.label}
           </p>
         )}
@@ -101,9 +101,9 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
           {block.items?.map((item, idx) => (
             <li
               key={item}
-              className="flex items-start gap-3.5 text-[16px] sm:text-[17px] leading-[1.66] text-[#111111]"
+              className="flex items-start gap-3.5 text-[clamp(1rem,0.96rem+0.18vw,1.0625rem)] leading-[1.66] text-[#111111]"
             >
-              <span className="tabular-nums text-[14px] font-semibold text-[#5A449E] min-w-[22px] pt-[0.2em]">
+              <span className="tabular-nums text-[0.875rem] font-semibold text-[#5A449E] min-w-[22px] pt-[0.2em]">
                 {idx + 1}.
               </span>
               <span>{item}</span>
@@ -117,12 +117,12 @@ function AnalysisBlockRenderer({ block }: { block: AnalysisBlock }) {
   return (
     <div className="max-w-[66ch]">
       {block.label && (
-        <p className="text-[13px] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-2">
+        <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.09em] text-[#5A449E] mb-2">
           {block.label}
         </p>
       )}
       {block.text && (
-        <p className="text-[16px] sm:text-[17px] leading-[1.68] text-[#111111]">
+        <p className="text-[clamp(1rem,0.96rem+0.18vw,1.0625rem)] leading-[1.68] text-[#111111]">
           {block.text}
         </p>
       )}
@@ -167,23 +167,23 @@ function StickyDeckCard({ card, index, total, onSelect }: StickyDeckCardProps) {
       <button
         type="button"
         onClick={onSelect}
-        className="w-full min-h-[225px] text-left bg-white border border-[#B9A7F0] hover:border-[#5A449E]/65 rounded-2xl p-6 sm:p-7 shadow-[0_10px_28px_rgba(90,68,158,0.12)] hover:shadow-[0_16px_38px_rgba(90,68,158,0.18)] flex flex-col justify-between gap-5 cursor-pointer transition-[border-color,box-shadow] duration-200 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#5A449E]"
+        className="w-full min-h-[210px] sm:min-h-[225px] text-left bg-white border border-[#B9A7F0] hover:border-[#5A449E]/65 rounded-2xl p-5 sm:p-7 shadow-[0_10px_28px_rgba(90,68,158,0.12)] hover:shadow-[0_16px_38px_rgba(90,68,158,0.18)] flex flex-col justify-between gap-4 sm:gap-5 cursor-pointer transition-[border-color,box-shadow] duration-200 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#5A449E]"
       >
         <div>
           <div className="flex items-center justify-between gap-3 mb-3">
-            <span className="tabular-nums text-[13px] font-semibold uppercase tracking-[0.1em] text-[#5A449E]">
+            <span className="tabular-nums text-[0.8125rem] font-semibold uppercase tracking-[0.1em] text-[#5A449E]">
               {card.number} / 0{total}
             </span>
-            <span className="text-[13px] font-medium text-[#5A449E]">
+            <span className="text-[0.8125rem] font-medium text-[#5A449E]">
               Click to open
             </span>
           </div>
-          <h3 className="text-[20px] sm:text-[22px] font-semibold tracking-tight leading-[1.3] text-[#111111] text-balance">
+          <h3 className="text-[clamp(1.1875rem,1.1rem+0.38vw,1.375rem)] font-semibold tracking-tight leading-[1.3] text-[#111111] text-balance">
             {card.heading}
           </h3>
         </div>
 
-        <p className="text-[15px] sm:text-[15.5px] leading-[1.58] text-[#111111]/78">
+        <p className="text-[clamp(0.9375rem,0.91rem+0.15vw,0.96875rem)] leading-[1.58] text-[#111111]/78">
           {card.preview}
         </p>
       </button>
@@ -235,17 +235,17 @@ export function YouTubeAnalysisSection() {
     >
       <div className="w-full">
         <header className="pb-7 border-b border-[#B9A7F0]">
-          <p className="text-[13px] sm:text-[13.5px] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-2.5">
+          <p className="text-[0.8125rem] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-2.5">
             {YOUTUBE_ANALYSIS_CONTENT.label}
           </p>
-          <h2 className="text-[2rem] sm:text-[2.5rem] font-semibold tracking-tight text-[#111111] text-balance">
+          <h2 className="text-[clamp(1.75rem,1.4rem+1.6vw,2.5rem)] font-semibold tracking-tight text-[#111111] text-balance">
             {YOUTUBE_ANALYSIS_CONTENT.heading}
           </h2>
-          <p className="mt-3.5 text-[17px] sm:text-[18px] leading-[1.68] text-[#111111]/85 max-w-[66ch]">
+          <p className="mt-3.5 text-[clamp(1.02rem,0.98rem+0.25vw,1.125rem)] leading-[1.68] text-[#111111]/85 max-w-[66ch]">
             {YOUTUBE_ANALYSIS_CONTENT.intro}
           </p>
           <div className="mt-4 flex flex-wrap items-center justify-between gap-4">
-            <p className="text-[15px] text-[#111111]/75">
+            <p className="text-[0.9375rem] text-[#111111]/75">
               <span>Channel: </span>
               <a
                 href={YOUTUBE_ANALYSIS_CONTENT.channelUrl}
@@ -264,7 +264,7 @@ export function YouTubeAnalysisSection() {
                 setSelectedCardId(null);
                 setViewAllOpen((prev) => !prev);
               }}
-              className="inline-flex items-center gap-1.5 text-[15px] font-medium text-[#5A449E] underline decoration-[#B9A7F0] underline-offset-4 hover:text-[#111111] hover:decoration-[#5A449E] transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E] rounded-sm"
+              className="inline-flex items-center gap-1.5 text-[0.9375rem] font-medium text-[#5A449E] underline decoration-[#B9A7F0] underline-offset-4 hover:text-[#111111] hover:decoration-[#5A449E] transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E] rounded-sm"
             >
               <Layers className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>{viewAllOpen ? 'Back to stacked deck' : 'Read all expanded'}</span>
@@ -277,7 +277,7 @@ export function YouTubeAnalysisSection() {
           ref={deckContainerRef}
           className="mt-6 mb-8 flex flex-wrap items-center justify-between gap-3"
         >
-          <p className="text-[15px] text-[#111111]/75">
+          <p className="text-[0.9375rem] text-[#111111]/75">
             {selectedCard
               ? 'Reading observation card'
               : viewAllOpen
@@ -299,7 +299,7 @@ export function YouTubeAnalysisSection() {
                     isActive ? closeReader() : openCard(card.id)
                   }
                   aria-pressed={isActive}
-                  className={`tabular-nums px-3 py-1.5 min-w-[38px] min-h-[38px] rounded-md text-[14px] font-semibold transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E] ${
+                  className={`tabular-nums px-3 py-1.5 min-w-[40px] min-h-[40px] rounded-md text-[0.875rem] font-semibold transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E] ${
                     isActive
                       ? 'bg-[#5A449E] text-white'
                       : 'bg-white/85 text-[#111111] border border-[#B9A7F0]/80 hover:bg-white hover:border-[#5A449E]'
@@ -320,14 +320,14 @@ export function YouTubeAnalysisSection() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -10, scale: 0.99 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full max-w-[760px] mx-auto bg-white border border-[#5A449E]/55 rounded-2xl p-6 sm:p-9 shadow-[0_16px_44px_rgba(90,68,158,0.14)]"
+              className="w-full max-w-[760px] mx-auto bg-white border border-[#5A449E]/55 rounded-2xl p-5 sm:p-9 shadow-[0_16px_44px_rgba(90,68,158,0.14)]"
             >
               <div className="flex items-start justify-between gap-4 pb-6 border-b border-[#B9A7F0]/60">
                 <div>
-                  <p className="tabular-nums text-[13px] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-2">
+                  <p className="tabular-nums text-[0.8125rem] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-2">
                     Observation {selectedCard.number} of 0{cards.length}
                   </p>
-                  <h3 className="text-[1.375rem] sm:text-[1.625rem] font-semibold tracking-tight leading-[1.3] text-[#111111] text-balance">
+                  <h3 className="text-[clamp(1.25rem,1.1rem+0.65vw,1.625rem)] font-semibold tracking-tight leading-[1.3] text-[#111111] text-balance">
                     {selectedCard.heading}
                   </h3>
                 </div>
@@ -336,7 +336,7 @@ export function YouTubeAnalysisSection() {
                   type="button"
                   onClick={closeReader}
                   aria-label="Close card and return to stacked layout"
-                  className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-lg bg-[#EDE7FB] hover:bg-[#B9A7F0]/50 text-[#111111] text-[14px] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                  className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-lg bg-[#EDE7FB] hover:bg-[#B9A7F0]/50 text-[#111111] text-[0.875rem] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                 >
                   <X className="w-4 h-4" aria-hidden="true" />
                   <span className="hidden sm:inline">Back to stack</span>
@@ -358,7 +358,7 @@ export function YouTubeAnalysisSection() {
                     type="button"
                     onClick={goPrev}
                     disabled={selectedIndex === 0}
-                    className="inline-flex items-center gap-1 px-3.5 py-2 min-h-[40px] rounded-lg border border-[#B9A7F0] text-[14.5px] font-medium text-[#111111] hover:bg-[#EDE7FB]/60 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                    className="inline-flex items-center gap-1 px-3.5 py-2 min-h-[40px] rounded-lg border border-[#B9A7F0] text-[0.90625rem] font-medium text-[#111111] hover:bg-[#EDE7FB]/60 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                   >
                     <ChevronLeft className="w-4 h-4" aria-hidden="true" />
                     <span>Previous</span>
@@ -367,7 +367,7 @@ export function YouTubeAnalysisSection() {
                     type="button"
                     onClick={goNext}
                     disabled={selectedIndex === cards.length - 1}
-                    className="inline-flex items-center gap-1 px-3.5 py-2 min-h-[40px] rounded-lg border border-[#B9A7F0] text-[14.5px] font-medium text-[#111111] hover:bg-[#EDE7FB]/60 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                    className="inline-flex items-center gap-1 px-3.5 py-2 min-h-[40px] rounded-lg border border-[#B9A7F0] text-[0.90625rem] font-medium text-[#111111] hover:bg-[#EDE7FB]/60 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                   >
                     <span>Next</span>
                     <ChevronRight className="w-4 h-4" aria-hidden="true" />
@@ -377,7 +377,7 @@ export function YouTubeAnalysisSection() {
                 <button
                   type="button"
                   onClick={closeReader}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 min-h-[40px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-[#111111] text-[14.5px] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 min-h-[40px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-[#111111] text-[0.90625rem] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                 >
                   <ArrowLeft className="w-4 h-4" aria-hidden="true" />
                   <span>Return to stack</span>
@@ -396,13 +396,13 @@ export function YouTubeAnalysisSection() {
               {cards.map((card) => (
                 <article
                   key={card.id}
-                  className="bg-white border border-[#B9A7F0] rounded-2xl p-6 sm:p-8 shadow-[0_6px_24px_rgba(90,68,158,0.08)]"
+                  className="bg-white border border-[#B9A7F0] rounded-2xl p-5 sm:p-8 shadow-[0_6px_24px_rgba(90,68,158,0.08)]"
                 >
                   <div className="pb-5 border-b border-[#B9A7F0]/55">
-                    <p className="tabular-nums text-[13px] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-2">
+                    <p className="tabular-nums text-[0.8125rem] font-semibold uppercase tracking-[0.1em] text-[#5A449E] mb-2">
                       Observation {card.number}
                     </p>
-                    <h3 className="text-[20px] sm:text-[23px] font-semibold tracking-tight leading-[1.32] text-[#111111] text-balance">
+                    <h3 className="text-[clamp(1.1875rem,1.1rem+0.45vw,1.4375rem)] font-semibold tracking-tight leading-[1.32] text-[#111111] text-balance">
                       {card.heading}
                     </h3>
                   </div>
@@ -424,7 +424,7 @@ export function YouTubeAnalysisSection() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="pt-2 pb-4 px-2"
+              className="pt-2 pb-4 px-3 sm:px-2"
             >
               <div className="relative">
                 {cards.map((card, index) => (
@@ -442,7 +442,7 @@ export function YouTubeAnalysisSection() {
                 <button
                   type="button"
                   onClick={() => openCard(cards[0].id)}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-[#111111] text-[15px] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-[#111111] text-[0.9375rem] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                 >
                   <span>Start reading from card 01</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -453,10 +453,10 @@ export function YouTubeAnalysisSection() {
         </AnimatePresence>
 
         <div className="mt-12 pt-8 border-t border-[#B9A7F0] max-w-[66ch]">
-          <h3 className="text-[22px] sm:text-[24px] font-semibold tracking-tight text-[#111111] mb-3">
+          <h3 className="text-[clamp(1.25rem,1.12rem+0.55vw,1.5rem)] font-semibold tracking-tight text-[#111111] mb-3">
             {YOUTUBE_ANALYSIS_CONTENT.takeaway.heading}
           </h3>
-          <p className="text-[17px] sm:text-[18px] leading-[1.7] text-[#111111]">
+          <p className="text-[clamp(1.02rem,0.98rem+0.25vw,1.125rem)] leading-[1.7] text-[#111111]">
             {YOUTUBE_ANALYSIS_CONTENT.takeaway.text}
           </p>
         </div>
