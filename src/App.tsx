@@ -105,7 +105,7 @@ export default function App() {
                 <a
                   href="#scripts"
                   onClick={(e) => smoothScrollToId(e, 'scripts')}
-                  className="inline-flex items-center gap-2.5 px-6 py-3 min-h-[46px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] active:bg-[#9c84e6] text-[#111111] text-[clamp(0.95rem,0.92rem+0.15vw,1rem)] font-semibold whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#5A449E]"
+                  className="inline-flex items-center gap-2.5 px-6 py-3 min-h-[46px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] active:bg-[#9c84e6] text-white text-[clamp(0.95rem,0.92rem+0.15vw,1rem)] font-semibold whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#5A449E]"
                 >
                   <span>{HERO_CONTENT.ctaLabel}</span>
                   <ArrowDown className="w-4 h-4" aria-hidden="true" />
@@ -198,7 +198,7 @@ export default function App() {
                         href={card.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[42px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-[#111111] text-[0.9375rem] font-semibold whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                        className="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[42px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-white text-[0.9375rem] font-semibold whitespace-nowrap transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                       >
                         <span>{card.buttonLabel}</span>
                         <ArrowUpRight className="w-4 h-4" aria-hidden="true" />

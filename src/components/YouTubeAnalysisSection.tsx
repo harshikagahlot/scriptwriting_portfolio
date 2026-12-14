@@ -377,7 +377,7 @@ export function YouTubeAnalysisSection() {
                 <button
                   type="button"
                   onClick={closeReader}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 min-h-[40px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-[#111111] text-[0.90625rem] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 min-h-[40px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-white text-[0.90625rem] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                 >
                   <ArrowLeft className="w-4 h-4" aria-hidden="true" />
                   <span>Return to stack</span>
@@ -442,7 +442,7 @@ export function YouTubeAnalysisSection() {
                 <button
                   type="button"
                   onClick={() => openCard(cards[0].id)}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-[#111111] text-[0.9375rem] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[44px] rounded-lg bg-[#B9A7F0] hover:bg-[#aa95eb] text-white text-[0.9375rem] font-semibold whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5A449E]"
                 >
                   <span>Start reading from card 01</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
